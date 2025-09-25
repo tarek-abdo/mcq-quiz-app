@@ -1,0 +1,88 @@
+{
+  "students": [
+    {
+      "username": "tarek",
+      "email": "tarek@gmail.com",
+      "password": "123",
+      "subjects": [
+        {
+          "name": "عربي",
+          "id": "1",
+          "degree": 2
+        },
+        {
+          "name": "عربي",
+          "id": "2",
+          "degree": 0
+        }
+      ],
+      "id": "1"
+    },
+    {
+      "id": "463b",
+      "username": "Roqa",
+      "email": "roqa@roqa.com",
+      "password": "123"
+    },
+    {
+      "id": "4e7b",
+      "username": "Huda",
+      "email": "huda@gmail.com",
+      "password": "123"
+    }
+  ],
+  "doctor": [
+    {
+      "id": "1",
+      "username": "admin",
+      "email": "admin@admin.com",
+      "password": "123"
+    }
+  ],
+  "login": [
+    {
+      "username": "Huda",
+      "role": "students",
+      "userId": "4e7b",
+      "id": "1"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "1",
+      "name": "عربي",
+      "questions": [
+        {
+          "question": "لماذا",
+          "answer1": "1",
+          "answer2": "2",
+          "answer3": "3",
+          "answer4": "4",
+          "correctAnswer": "4"
+        },
+        {
+          "question": "بين",
+          "answer1": "2",
+          "answer2": "4",
+          "answer3": "6",
+          "answer4": "8",
+          "correctAnswer": "8"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "عربي",
+      "questions": [
+        {
+          "question": "الاول",
+          "answer1": "عربي",
+          "answer2": "ماث",
+          "answer3": "3",
+          "answer4": "2",
+          "correctAnswer": "3"
+        }
+      ]
+    }
+  ]
+}

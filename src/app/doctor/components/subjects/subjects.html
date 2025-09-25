@@ -1,0 +1,26 @@
+
+            <div class="subjectBox">
+                <div class="row">
+                  @for (item of subjects;track $index; let index = $index){
+                    <div class="col-md-3 col-sm-12" routerLink="/exam/{{item.id}}">
+                        <div class="namesubject">
+                            <div>{{ item.name }}</div>
+                        </div>
+                        <div class="subBtn">
+
+                           @if(user?.role == 'doctor'){
+                            <button matButton="filled" color="warn"  class="mx-1" (click)="delete(index)" >حذف</button>
+                            <button mat-raised-button color="primary"  class="mx-1">عرض</button>
+                           }
+
+                            @if(user?.role == 'students'){
+                            <button mat-raised-button class="mx-1 btn btn-success">ابدأ الاختبار</button>
+                           }
+
+                        </div>
+                    </div>
+                  }
+
+
+                </div>
+            </div>
