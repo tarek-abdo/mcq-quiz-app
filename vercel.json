@@ -1,9 +1,10 @@
 {
   "builds": [
-    { "src": "package.json", "use": "@vercel/static-build", "config": { "distDir": "dist/quiz-app" } },
+    { "src": "package.json", "use": "@vercel/static-build", "config": { "distDir": "dist/quiz-app/browser" } },
     { "src": "api/**/*.js", "use": "@vercel/node" }
   ],
   "routes": [
+     { "handle": "filesystem" },
     { "src": "/api/(.*)", "dest": "/api/index.js" },
     { "src": "/(.*)", "dest": "/index.html" }
   ]
